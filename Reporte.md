@@ -12,7 +12,7 @@ En caso de que a la hora se sumar los datos obtuviéramos un carry, creamos un e
 Después de verificar que no existe un carry, llamamos a la función decodificación donde sumamos el resultado de nuestra suma con PCl, y regresamos con el resultado de la suma decodificado guardado en W para mostrarnos un punto en el display de 7 segmentos.
 Para que este dato sea mostrado por nuestro display, mandamos lo guardado W a nuestro Puerto D donde esta conectado el display. 
 Acabando esto, llamamos a Base; el cual es el inicio de nuestro de programa para así crear un loop infinito.
-##Preguntas y resultados
+## Preguntas y resultados
 1.	¿Se presento algún problema al usar solo 4 pines del puerto para leer cada uno de los números?  De ser así, cómo lo solucionaste? Como había mencionado antes, al usar dos máscaras (una para los bits mas significativos y otra para los menos significativos) tarde que temprano tendríamos que recorrer el registro, ya si queremos usar un puerto para la lectura de dos números es indispensable hacer dicha operación. Y segundo, es que usando dicha operación para la siguiente lectura me sigue generando un nuevo corrimiento a la derecha por lo que tuve que realizar un nuevo corrimiento pero a la izquierda.
 
 2.	Menciona algún otro problema presentado y la forma de solucionarlo.
