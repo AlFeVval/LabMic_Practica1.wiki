@@ -4,8 +4,10 @@ Esta primera práctica se basa en la decodificación binaria a un display de 7 s
 
 ## <-- Desarrollo -->
 Para el primer punto definimos el puerto B de nuestro microcontrolador como entradas mientras que el puerto D como salida.
-Posteriormente elegimos los bits más significativos para nuestro primer numero y hacer pruebas. Esto generó problemas, ya que al ser los mas significativos y al estar como los bits mas grandes, de la manera en que esta hecho el decodificador buscaba localidades que no se encontraban, y por ende, generaban basura.
-Posteriormente leíamos nuestro primer dato y este es movido a W, aplicábamos una máscara para que solo sean tomados en cuenta los bits más significativos y hacer pruebas. Esto generó problemas, ya que al ser los más significativos y al estar como los bits más grandes, de la manera en que esta hecho el decodificador buscaba localidades que no se encontraban, y por ende, generaban basura.
+Posteriormente elegimos los bits más significativos para nuestro primer numero y hacer pruebas. Esto generó problemas, ya que al ser los mas significativos y al estar como los bits mas grandes, de la manera en que esta hecho el decodificador buscaba localidades que no se encontraban, y por ende, nos mandaba a un stack overflow dado a que no encontraba dichas direcciones.
+![](file:///C:/Users/alanr/Downloads/Imagen1.png)
+Posteriormente leíamos nuestro primer dato y este es movido a W, aplicábamos una máscara para que solo sean tomados en cuenta los bits más significativos y hacer pruebas. 
+
 Por lo tanto, tuvimos que correr 3 veces a la derecha nuestro dato y guardarlo en Wreg y mandarlo a Temp, para que el corrimiento sea correcto necesitamos actualizar nuestra variable Temp después de cada corrimiento.
 Luego leemos de nuevo el puerto B para obtener un segundo dato y aplicamos una máscara para los bits menos significativos y lo guardamos en Temp2, por cierta razón que no entendimos nuestro dato quedaba corrido a la derecha, por lo que corríamos a la izquierda nuestro dato y actualizamos Temp2 con nuestro segundo dato ya corrido. Pasamos lo que tenemos en Temp2 a Wreg y sumamos lo que tenemos en Wreg con lo que tenemos en Temp, sumando así nuestros dos datos.
 En caso de que a la hora se sumar los datos obtuviéramos un carry, creamos un evento llamado Carry Event para mostrar dicho carry; de no existir el carry la instrucción es brincada.
