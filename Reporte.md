@@ -5,3 +5,17 @@ Esta primera práctica se basa en la decodificación binaria a un display de 7 s
 ## <-- Desarrollo -->
 Para el primer punto definimos el puerto B de nuestro microcontrolador como entradas mientras que el puerto D como salida.
 Posteriormente elegimos los bits más significativos para nuestro primer numero y hacer pruebas. Esto generó problemas, ya que al ser los mas significativos y al estar como los bits mas grandes, de la manera en que esta hecho el decodificador buscaba localidades que no se encontraban, y por ende, generaban basura.
+Posteriormente leíamos nuestro primer dato y este es movido a W, aplicábamos una máscara para que solo sean tomados en cuenta los bits más significativos y hacer pruebas. Esto generó problemas, ya que al ser los más significativos y al estar como los bits más grandes, de la manera en que esta hecho el decodificador buscaba localidades que no se encontraban, y por ende, generaban basura.
+Por lo tanto, tuvimos que correr 3 veces a la derecha nuestro dato y guardarlo en Wreg y mandarlo a Temp, para que el corrimiento sea correcto necesitamos actualizar nuestra variable Temp después de cada corrimiento.
+Luego leemos de nuevo el puerto B para obtener un segundo dato y aplicamos una máscara para los bits menos significativos y lo guardamos en Temp2, por cierta razón que no entendimos nuestro dato quedaba corrido a la derecha, por lo que corríamos a la izquierda nuestro dato y actualizamos Temp2 con nuestro segundo dato ya corrido. Pasamos lo que tenemos en Temp2 a Wreg y sumamos lo que tenemos en Wreg con lo que tenemos en Temp, sumando así nuestros dos datos.
+En caso de que a la hora se sumar los datos obtuviéramos un carry, creamos un evento llamado Carry Event para mostrar dicho carry; de no existir el carry la instrucción es brincada.
+Después de verificar que no existe un carry, llamamos a la función decodificación donde sumamos el resultado de nuestra suma con PCl, y regresamos con el resultado de la suma decodificado guardado en W para mostrarnos un punto en el display de 7 segmentos.
+Para que este dato sea mostrado por nuestro display, mandamos lo guardado W a nuestro Puerto D donde esta conectado el display. 
+Acabando esto, llamamos a Base; el cual es el inicio de nuestro de programa para así crear un loop infinito.
+##Preguntas y resultados
+1.	¿Se presento algún problema al usar solo 4 pines del puerto para leer cada uno de los números?  De ser así, cómo lo solucionaste? Como había mencionado antes, al usar dos máscaras (una para los bits mas significativos y otra para los menos significativos) tarde que temprano tendríamos que recorrer el registro, ya si queremos usar un puerto para la lectura de dos números es indispensable hacer dicha operación. Y segundo, es que usando dicha operación para la siguiente lectura me sigue generando un nuevo corrimiento a la derecha por lo que tuve que realizar un nuevo corrimiento pero a la izquierda.
+
+2.	Menciona algún otro problema presentado y la forma de solucionarlo.
+
+A la hora de hacer nuestra mascara, y de la manera que esta hecho el decodificador no encontraba las localidades mandando basura, por lo que tuvimos que correr nuestros datos 3 veces a la izquierda.
+
