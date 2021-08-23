@@ -68,3 +68,24 @@ Acabando esto, llamamos a Base; el cual es el inicio de nuestro de programa para
 
 2.	Menciona algún otro problema presentado y la forma de solucionarlo. Y segundo, es que usando dicha operación para la siguiente lectura me sigue generando un nuevo corrimiento a la derecha por lo que tuve que realizar un nuevo corrimiento pero a la izquierda para nuestro segundo dato.
 
+### Resultados
+Estado inicial
+
+![image](https://user-images.githubusercontent.com/88679162/130508064-239c2fb4-a70c-4bc8-9949-2b6c9bb7ab34.png)
+
+Usando el dato A
+
+![image](https://user-images.githubusercontent.com/88679162/130508208-76d71b2b-4036-4457-9e9f-ff1b9d5559e5.png)
+
+Usando el dato B
+
+![image](https://user-images.githubusercontent.com/88679162/130508324-bcacbb3e-ab63-451a-8413-df31f7b1bcd6.png)
+
+Operando la suma
+
+![image](https://user-images.githubusercontent.com/88679162/130508402-2b29e6fb-4f8b-4113-af5f-c74dfa990931.png)
+
+Mostrando el evento de carry
+
+![image](https://user-images.githubusercontent.com/88679162/130508619-26ef4cdf-ad93-4d9b-b167-0e5ba3915c4d.png)
+
