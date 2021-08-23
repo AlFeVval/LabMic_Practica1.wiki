@@ -13,9 +13,7 @@ Después de verificar que no existe un carry, llamamos a la función decodificac
 Para que este dato sea mostrado por nuestro display, mandamos lo guardado W a nuestro Puerto D donde esta conectado el display. 
 Acabando esto, llamamos a Base; el cual es el inicio de nuestro de programa para así crear un loop infinito.
 ## Preguntas y resultados
-1.	¿Se presento algún problema al usar solo 4 pines del puerto para leer cada uno de los números?  De ser así, cómo lo solucionaste? Como había mencionado antes, al usar dos máscaras (una para los bits mas significativos y otra para los menos significativos) tarde que temprano tendríamos que recorrer el registro, ya si queremos usar un puerto para la lectura de dos números es indispensable hacer dicha operación. Y segundo, es que usando dicha operación para la siguiente lectura me sigue generando un nuevo corrimiento a la derecha por lo que tuve que realizar un nuevo corrimiento pero a la izquierda.
+1.	¿Se presento algún problema al usar solo 4 pines del puerto para leer cada uno de los números?  De ser así, cómo lo solucionaste? Como había mencionado antes, al usar dos máscaras (una para los bits mas significativos y otra para los menos significativos) tarde que temprano tendríamos que recorrer el registro, ya si queremos usar un puerto para la lectura de dos números es indispensable hacer dicha operación. 
 
-2.	Menciona algún otro problema presentado y la forma de solucionarlo.
-
-A la hora de hacer nuestra mascara, y de la manera que esta hecho el decodificador no encontraba las localidades mandando basura, por lo que tuvimos que correr nuestros datos 3 veces a la izquierda.
+2.	Menciona algún otro problema presentado y la forma de solucionarlo. Y segundo, es que usando dicha operación para la siguiente lectura me sigue generando un nuevo corrimiento a la derecha por lo que tuve que realizar un nuevo corrimiento pero a la izquierda para nuestro segundo dato.
 
